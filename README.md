@@ -1,6 +1,7 @@
 # Automated Cloud Audit & Cost-Governance Infrastructure (Terraform + GCP)
 
-![Terraform IaC CI](https://github.com)
+![Terraform IaC CI](https://github.com/ParamitaDharChaudhury/gcp-log-archiver-terraform/actions/workflows/terraform-ci.yml/badge.svg)
+)
 
 An Infrastructure-as-Code (IaC) solution built with **Terraform** to automate Google Cloud log routing, tiered storage cost optimization, BigQuery error analytics, and least-privilege IAM governance.
 
@@ -32,4 +33,5 @@ terraform apply -var="project_id=YOUR_PROJECT_ID"
 ```
 
 ## Related Portfolio Projects
-- **[gcp-playwright-monitor](https://github.com):** Serverless website health & price monitoring pipeline using Python, Playwright, Docker, Cloud Run Jobs, and Cloud Scheduler.
+- **[gcp-playwright-monitor](https://github.com/ParamitaDharChaudhury/gcp-playwright-monitor):** Serverless website health & price monitoring pipeline using Python, Playwright, Docker, Cloud Run Jobs, and Cloud Scheduler.
+
