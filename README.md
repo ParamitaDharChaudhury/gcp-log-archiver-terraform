@@ -1,6 +1,6 @@
 # Automated Cloud Audit & Cost-Governance Infrastructure (Terraform + GCP)
 
-![Terraform IaC CI](https://github.com/ParamitaDharChaudhury/gcp-log-archiver-terraform/actions/workflows/terraform-ci.yml/badge.svg)
+[![Terraform IaC CI](https://github.com/ParamitaDharChaudhury/gcp-log-archiver-terraform/actions/workflows/terraform-ci.yml/badge.svg)](https://github.com/ParamitaDharChaudhury/gcp-log-archiver-terraform/actions/workflows/terraform-ci.yml)
 
 An Infrastructure-as-Code (IaC) solution built with **Terraform** to automate Google Cloud log routing, tiered storage cost optimization, BigQuery error analytics, and least-privilege IAM governance.
 
